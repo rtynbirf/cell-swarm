@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/cell-swarm"><img src="banner.png" width="100%" alt="cell-swarm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/cell-swarm@main/repo-muse.svg" width="100%" alt="Муза cell-swarm: мастерская ПОЛЛОК · РОЙ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -14,13 +8,25 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы cell-swarm в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы cell-swarm №24 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 161 | 30 | 548 | 2026-11-30 | 30 |
+| 161 | 29 | 549 | 2026-11-30 | 100 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# cell-swarm
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/cell-swarm"><img src="banner.png" width="100%" alt="cell-swarm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # cell-swarm
 
