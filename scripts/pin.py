@@ -61,8 +61,10 @@ def github_license(repo_url: str, token: str | None) -> str:
     with urllib.request.urlopen(request, timeout=30) as response:
         data = json.load(response)
     spdx = (data.get("license") or {}).get("spdx_id")
-    return f"{spdx} (живой API, дата {date.today().isoformat()})" if spdx else \
-        f"NOASSERTION (живой API: лицензии нет, дата {date.today().isoformat()})"
+    # Закон verify.py: license_pre обязан нести пометку статуса — «верифицировано»
+    # или «предварительно» (урок метаболизма #19: формат без пометки роняет verify).
+    return (f"{spdx} (верифицировано живым GitHub API, дата {date.today().isoformat()})" if spdx else
+            f"NOASSERTION (живой API: лицензии нет, дата {date.today().isoformat()}; предварительно)")
 
 
 # --- корень пломб-цепи карточек (Э-2.2, #9, волна ×6) ---
