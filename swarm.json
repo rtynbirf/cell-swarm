@@ -490,9 +490,9 @@
   },
   "cards_seals": {
     "seals": "SEALS.jsonl",
-    "tip": "306e058a6175eefee38e915b7731fe70589e23330fb8f6b6fbd60976760eda47",
-    "cards": 14,
-    "updated_at": "2026-11-17"
+    "tip": "df3bd39ce762f61d4ee584c956ae5c1c8515e18e4d928c0d28ca72f49b940219",
+    "cards": 26,
+    "updated_at": "2026-12-01"
   },
   "integrity_method": "sha256(hex(utf8(commit_sha))) — свердываем содержимое через пин-сумму",
   "canon": {
