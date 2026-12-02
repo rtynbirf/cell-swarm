@@ -12,7 +12,7 @@ name: "genome-drift — сверка пинов с живыми HEAD"
 on:
   schedule:
     # вт 04:17 UTC — свободный слот расписания
-    - cron: "17 4 * * 2"
+    - cron: "12 6 * * 2"
   workflow_dispatch:
     inputs:
       mode:
