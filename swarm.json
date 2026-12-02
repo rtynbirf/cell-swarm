@@ -1,5 +1,5 @@
 {
-  "genome_version": "0.2.21",
+  "genome_version": "0.2.22",
   "fetched_at": "2026-12-02",
   "fetch_method": "GitHub API /repos/<owner>/<repo>/branches/<pin_ref> (fallback: git ls-remote refs/heads/<pin_ref>, SHA эквивалентны) — живая сверка genome_drift.py на 2026-12-02",
   "licenses_verified_at": "2026-11-25",
@@ -45,13 +45,13 @@
     {
       "name": "singulyar",
       "repo": "https://github.com/rtynbirf/singulyar.git",
-      "pin": "a7e77d626898f36721c40c30ac058e67b014fc4a",
+      "pin": "9d6ad1f3023f805254bc998134f7b1b022b74b29",
       "role": "корпус 68 песен × 197 языков офлайн (С184–С187: чистовики вшиты, РУВСОН целиком); кандидат в память роя; здесь же тело РУМУ (ветка rumu — пин следит за телом; 2026-11-05 влит свой каталог — вариант (в), ADR-0011 ядра: catalog.js CC0, своя нумерация i:1..249; вечер — такт «ФЛАГМАН»: страница СИНГУЛЯР_01 v3.0 переработана — сансара/очередь/звук/запись/bento/ленивые файлы, PR#47; утро — такты «НЕ РАБОТАЕТ»+«ЧИСТОВИКИ»: кэш v212 лечит мёртвые вьюхи player/catalog ·01, тексты пересажены на чистовики ruvson-lyrics (63 песни), hashchange-вьюхи, PR#48; догон — пины стражей и живых лиц выровнены цехом правды за v212, PR#49; утро — такт «ДОГОН за ·56»: Такт-гейт поймал 6 красных от чужого С154 — офлайн-закон, симметрия нитей, Малыш, средовые гарды фондов выровнены честно (PR#50/51/52), гейт зелёный)",
       "system_pre": "memory",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "файлы + манифест данных",
       "pin_ref": "rumu",
-      "integrity": "sha256-e53b122889081c35f03a6bf036b41baeb402262b86f990710210740f0fe814b3",
+      "integrity": "sha256-ba8b93eddc37f13d61333403f94418435b717b01d5d1d0d75b17bcfa8ee36505",
       "fetched_at": "2026-12-02",
       "overseer": "корпус 64 песни",
       "a2a": {
@@ -299,12 +299,12 @@
     {
       "name": "karta",
       "repo": "https://github.com/rtynbirf/karta.git",
-      "pin": "a73fd6478134a3e1c6da5b00e995fd39be4a1e09",
+      "pin": "0620619c2af4c9ffe34d91ba45622825d0800761",
       "role": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ. КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа; свод-реестр дома по канону ssot.",
       "system_pre": "genome",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "карта-генератор из живого API",
-      "integrity": "sha256-d8c32a5f559a02c5ca9e1027b7af4ede82950fc12de0eaffcac686d6b3eeecc6",
+      "integrity": "sha256-2096ce93182a6b3a04e2ad14f52af44a80ad8cb775c701e15295d1a648abd660",
       "fetched_at": "2026-12-02",
       "overseer": "карта вселенной роя (ssot)",
       "a2a": {
@@ -407,12 +407,12 @@
     {
       "name": "factum",
       "repo": "https://github.com/rtynbirf/factum.git",
-      "pin": "5789a383f827c5949fe7cb1adf5b4ab496bf9589",
+      "pin": "e5a9b19116820ff71f72bce026a1c0a7d94d3bb7",
       "role": "СЕРДЦЕ УЛЬЯ: ФСМ-автомат делает факты (fact = bytes); соты JOURNAL.md append-only с sha256-цепочкой (prev = sha256 предыдущей строки, якорь GENESIS); ЭКГ pulse.py (LIVE/STALE/дефибрилляция, свидетель PULSE_LOG.md); удары каждые 6 ч; миры SKI/BCI/CHEM",
       "system_pre": "metabolism",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "python3 factum.py --heartbeat · --verify (хеш-цепочка сот)",
-      "integrity": "sha256-3a084aa8d4bea03ca4cc6b010e572369a5588568a64a2cfabadd190f04d9af13",
+      "integrity": "sha256-93dbf02caaf76393033f62a4891c8b845fb2262ec63796fdf2081303e7d157bc",
       "fetched_at": "2026-12-02",
       "overseer": "СЕРДЦЕ — удар по расписанию, свидетель ЭКГ не дремлет",
       "a2a": {
