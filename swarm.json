@@ -9,7 +9,7 @@
     {
       "name": "polymath-os",
       "repo": "https://github.com/rtynbirf/polymath-os.git",
-      "pin": "a7292870fece68c4bb29699fe374fbcf00b06c1a",
+      "pin": "1be68bd021e32dbb59a643b3a702ea7997d32ad4",
       "role": "ОС Человека: 5 слоёв + Decree Log (PID 1, append-only, hash-chained, Ed25519), SINGULYAR EIR; substrate роя; дыра мембраны llms.txt закрыта веткой membrane-2026-11-05",
       "system_pre": "substrate",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -407,7 +407,7 @@
     {
       "name": "factum",
       "repo": "https://github.com/rtynbirf/factum.git",
-      "pin": "1d4ca6ad9df7f2704990412751f9fa5fe2f756ab",
+      "pin": "d604d4dd00b687a9d0f8d0c712adae8747c63a6f",
       "role": "СЕРДЦЕ УЛЬЯ: ФСМ-автомат делает факты (fact = bytes); соты JOURNAL.md append-only с sha256-цепочкой (prev = sha256 предыдущей строки, якорь GENESIS); ЭКГ pulse.py (LIVE/STALE/дефибрилляция, свидетель PULSE_LOG.md); удары каждые 6 ч; миры SKI/BCI/CHEM",
       "system_pre": "metabolism",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -425,7 +425,7 @@
     {
       "name": "noosetka",
       "repo": "https://github.com/rtynbirf/noosetka.git",
-      "pin": "ee56ddc210e0663d806d2595a631789ee3c62fdf",
+      "pin": "4783bdc3a681ea9a332b6ad9e6a16089f1737960",
       "role": "ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется (GHOST → WIRE → LIVE → READY); REVE: layout → render",
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
