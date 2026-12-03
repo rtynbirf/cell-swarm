@@ -1,7 +1,7 @@
 {
-  "genome_version": "0.2.22",
+  "genome_version": "0.2.23",
   "fetched_at": "2026-12-03",
-  "fetch_method": "git ls-remote HEAD + GitHub API (где взялось) — живые данные на 2026-12-03",
+  "fetch_method": "GitHub API /repos/<owner>/<repo>/branches/<pin_ref> (fallback: git ls-remote refs/heads/<pin_ref>, SHA эквивалентны) — живая сверка genome_drift.py на 2026-12-03",
   "licenses_verified_at": "2026-11-25",
   "licenses_method": "GitHub API /repos/<o>/<r>/license 2026-11-25; factum/noosetka — MIT добавлен рукой Прораба 2026-11-25 (тела инертны к пушу); inv-automat — тело не тронуто (revo-obhod/dom-avtomat стреляют на push — жанр экипажа), NOASSERTION честно",
   "note": "Связь указателями (ADR-0002): геном хранит SHA, не контент. Обновление клетки = один SHA в геноме (make pins).",
@@ -14,8 +14,8 @@
       "system_pre": "substrate",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "слои + bootstrap-скрипты",
-      "integrity": "sha256-4704350e6eface8c89a16295cf4eb5a17e1adf4c26b27501aa463714d98a62c1",
-      "fetched_at": "2026-12-02",
+      "integrity": "sha256-edc9404fe1ec71d508fc8580f9fe63acfeb68de5862cd8371071eb189bcdc0df",
+      "fetched_at": "2026-12-03",
       "overseer": "ОС Человека",
       "a2a": {
         "name": "polymath-os",
@@ -33,7 +33,7 @@
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "браузерный API",
       "integrity": "sha256-6a90573e9770f9017349bedc0661efef946d324137752e0db8c89ffe9090ed8e",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "локальный инференс в",
       "a2a": {
         "name": "singulyar-llm",
@@ -52,7 +52,7 @@
       "interface": "файлы + манифест данных",
       "pin_ref": "rumu",
       "integrity": "sha256-ba8b93eddc37f13d61333403f94418435b717b01d5d1d0d75b17bcfa8ee36505",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "корпус 64 песни",
       "a2a": {
         "name": "singulyar",
@@ -70,7 +70,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "конфиги ноды",
       "integrity": "sha256-f60a7c9cd69d0134ebf8dfb4ace5517cc982e3511bb16ad883be66b82ef356d2",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "суверенный узел-хост «настроил",
       "a2a": {
         "name": "cell65-host",
@@ -88,7 +88,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "плеер поверх P2P",
       "integrity": "sha256-41e7e55cc7c65fdc967703174f98e9828a7737a19a70021fb6d2729a51e1c364",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "держатель имени РУМУ",
       "a2a": {
         "name": "rumu",
@@ -106,7 +106,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "модели + consent-манифест",
       "integrity": "sha256-1999a1cd6237c8c8df1339f16c64fb61edb6a6e434f857892a83fd7d0a997fef",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "атлас голосов; свой",
       "a2a": {
         "name": "voice-atlas-llm",
@@ -124,7 +124,7 @@
       "license_pre": "CC-BY-4.0 (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "реестр указателей",
       "integrity": "sha256-b005e06b7c63dc0c5ac6ebdce6da04c4a25bb7947c5cbc4a94b81e1985ea93a6",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "реестр-указатель платформ; про",
       "a2a": {
         "name": "global-video-platforms-registry",
@@ -143,7 +143,7 @@
       "interface": "synapse/consent.py, blood/envelope.schema.json, ADR-0017",
       "bridge": true,
       "integrity": "sha256-487497569df9839fb18de8b06d1c46cc0a49ea755fde260ce332a7da59cda5a9",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "дом",
       "a2a": {
         "name": "commons",
@@ -161,7 +161,7 @@
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "python3 runtime_protocol.py | make verify | make demo",
       "integrity": "sha256-6776db9e1d85eac4951c313ff5d9365e05ddabf1bdd2f5972a20e724e3f3d628",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "исполнимая модель динамики",
       "a2a": {
         "name": "runtime-protocol",
@@ -179,7 +179,7 @@
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "cargo test / make verify; пин живым ls-remote",
       "integrity": "sha256-68066bf9471fa8794ca57b23eff33994e563a83847b371dbfa1895a6db54b7c9",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "первая Rust-клетка",
       "a2a": {
         "name": "cell-rs",
@@ -197,7 +197,7 @@
       "interface": "make agryp | make audit | make demo | bench/bench8a.sh",
       "pin": "213a924484db5b76f7000d4015fc34036ae537e3",
       "integrity": "sha256-c21521295b036361ff98912092afeab997ba7515a10a74ae0922679862a05cbd",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "процесс-супервизор агентов роя",
       "a2a": {
         "name": "agryp",
@@ -215,7 +215,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "CLI: stdin/файл-коллекция, JSON-статусы (SUPPORTED/UNKNOWN/UNVERIFIED_SUBMITTER_ASSERTION)",
       "integrity": "sha256-c2570d569f5635b0949092ddce871feb62a1b96d0cc03f0cdde51acdeb7d7a6b",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "доказательства роя",
       "a2a": {
         "name": "lex-naturae",
@@ -233,7 +233,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "аудит-снапшоты релизами (audit-snapshot-2026-11-15)",
       "integrity": "sha256-217ca06366182bc76367d9908b6dd7dea91fb1018d6287f66d6d8c4f61f5dddb",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "независимый аудит роя",
       "a2a": {
         "name": "singulyar-a0-audit",
@@ -251,7 +251,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "HTTP-страница + ACAO:* заголовки GitHub Pages",
       "integrity": "sha256-31b9a0279525258d8485a744873a411d3d4898b54e86e6ed6ec6599960bef062",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "CORS-хост дома",
       "a2a": {
         "name": "fond-host",
@@ -269,7 +269,7 @@
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "скрипты + снипеты",
       "integrity": "sha256-cf5ba59732acb46cd002edbd2ede6e5cbe0f05f70e66cce064f9deb1f0748722",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "код дома: место по канону §4",
       "a2a": {
         "name": "code",
@@ -287,7 +287,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "манифест + механический судья",
       "integrity": "sha256-c6fa9a287e89f9f95d8aa9a1329330ede93a6210fc7fef32328fcc87b1a88b6d",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "механический судья инвариантов",
       "a2a": {
         "name": "invariant-manifest",
@@ -305,7 +305,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "карта-генератор из живого API",
       "integrity": "sha256-2096ce93182a6b3a04e2ad14f52af44a80ad8cb775c701e15295d1a648abd660",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "карта вселенной роя (ssot)",
       "a2a": {
         "name": "karta",
@@ -323,7 +323,7 @@
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "канон-тексты + гайды",
       "integrity": "sha256-2de877494f72410f365507aa58474f90519daaa9227c44fef47d6185cfd46e2c",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "знания дома: канон-тексты и досье",
       "a2a": {
         "name": "kb",
@@ -341,7 +341,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "стенд: цель/обязательство/пересмотр",
       "integrity": "sha256-8aec0214b3a73b9c67c070e05f36574b36bf00de189f9be611b18ac8b81b4c09",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "испытательный стенд автономности агента",
       "a2a": {
         "name": "lfs-core",
@@ -359,7 +359,7 @@
       "license_pre": "CC-BY-4.0 (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "шаблон-зерно: мембрана+CI+закон рождения",
       "integrity": "sha256-8b1cc269601a43f386e4fc837085c2109d04c1e642c6fd8953ae0c77d9dca726",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "зерно дома: закон рождения клеток",
       "a2a": {
         "name": "repo-seed",
@@ -377,7 +377,7 @@
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "CI qa_atlas.py 16 проверок; релизы v1.6 (XLSX/CSV/JSON); data/passports.json — вход виджета",
       "integrity": "sha256-b3cbd4153c036a81775d9c3207cb49e09eb705086e04739e551cf004be64fbf8",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "карта=территория: ни одного выдуманного числа",
       "a2a": {
         "name": "global-practice-atlas",
@@ -395,7 +395,7 @@
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "python3 run_all.py; unittest 11/11 · пары 43/43 · эмерджентные 11/11",
       "integrity": "sha256-76f5680c420a1a2e76ce257baf505a61589982cd7ad992df65cd587f81330e47",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "автомат канона: вердикты, а не мнения",
       "a2a": {
         "name": "relomat",
@@ -412,8 +412,8 @@
       "system_pre": "metabolism",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "python3 factum.py --heartbeat · --verify (хеш-цепочка сот)",
-      "integrity": "sha256-93dbf02caaf76393033f62a4891c8b845fb2262ec63796fdf2081303e7d157bc",
-      "fetched_at": "2026-12-02",
+      "integrity": "sha256-b01f86e4c96db62c48c7c51ceabd112537ff737ea12bd6b75303f78bfadd2234",
+      "fetched_at": "2026-12-03",
       "overseer": "СЕРДЦЕ — удар по расписанию, свидетель ЭКГ не дремлет",
       "a2a": {
         "name": "factum",
@@ -430,8 +430,8 @@
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "бейдж читает committed JSON и не может соврать",
-      "integrity": "sha256-e5a1110cc076c4eedf99675e397a81d1f1f1f78e067bd65a9c8389c3b7476b1c",
-      "fetched_at": "2026-12-02",
+      "integrity": "sha256-266ae92eecfee5554ff5a436e8080c17207bef7c7112357299c17a492dfadde4",
+      "fetched_at": "2026-12-03",
       "overseer": "ноосетка: свидетель миров",
       "a2a": {
         "name": "noosetka",
@@ -449,7 +449,7 @@
       "license_pre": "NOASSERTION (живой API: лицензии нет, дата 2026-12-01; предварительно)",
       "interface": "Pages-отчёт; ledger append-only; свидетель inv-witness",
       "integrity": "sha256-d7f9fe57a0199b422e2b88a4d32b85ccb47b8b9160ec93be39771db8e2ea659f",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "инвентарь: сверка клеймов с территорией",
       "a2a": {
         "name": "inv-automat",
@@ -467,7 +467,7 @@
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "мета-snapshot дома одним набором",
       "integrity": "sha256-599fa3d5c17be1f339508868dd7e2df55212dfbe53194547c91e6664334ce565",
-      "fetched_at": "2026-12-02",
+      "fetched_at": "2026-12-03",
       "overseer": "мета-слой: управление домом",
       "a2a": {
         "name": "meta-layer-kit",
