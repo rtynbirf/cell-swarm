@@ -116,6 +116,6 @@ blob-ша текущего баннера); иначе тишина: 0 комм�
 
 ## Общие межрепозиторные инициативы
 
-Перед работой с геномом, клетками или межрепозиторными связями прочти [общий реестр инициатив аккаунта](https://github.com/rtynbirf/rtynbirf/blob/main/INITIATIVES.md). Пространственная инициатива СИНГУЛЯР v2 зарегистрирована там как INIT-S-001; её канонический пакет находится в [singulyar/docs/ПРОСТРАНСТВЕННЫЙ_ПРОЕКТ_v2](https://github.com/rtynbirf/singulyar/tree/docs/spatial-project-v2/docs/%D0%9F%D0%A0%D0%9E%D0%A1%D0%A2%D0%A0%D0%90%D0%9D%D0%A1%D0%A2%D0%92%D0%95%D0%9D%D0%9D%D0%AB%D0%99_%D0%9F%D0%A0%D0%9E%D0%95%D0%9A%D0%A2_v2).
+Перед работой с геномом, клетками или межрепозиторными связями прочти [общий реестр инициатив аккаунта](https://github.com/rtynbirf/rtynbirf/blob/docs/initiative-continuity/INITIATIVES.md) (PR [rtynbirf#17](https://github.com/rtynbirf/rtynbirf/pull/17)). Пространственная инициатива СИНГУЛЯР v2 зарегистрирована там как INIT-S-001; её канонический пакет находится в [singulyar/docs/ПРОСТРАНСТВЕННЫЙ_ПРОЕКТ_v2](https://github.com/rtynbirf/singulyar/tree/docs/spatial-project-v2/docs/%D0%9F%D0%A0%D0%9E%D0%A1%D0%A2%D0%A0%D0%90%D0%9D%D0%A1%D0%A2%D0%92%D0%95%D0%9D%D0%9D%D0%AB%D0%99_%D0%9F%D0%A0%D0%9E%D0%95%D0%9A%D0%A2_v2).
 
 Это указатель обнаружения, не мандат менять клетки. Не обновляй genome pins и роли только ради упоминания инициативы: сначала установи реальную зависимость, источник SHA и критерий приёмки.
