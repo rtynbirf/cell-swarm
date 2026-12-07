@@ -1,5 +1,5 @@
 # genome-drift — детектор дрейфа пинов генома (П-05 «Геном как локфайл», polimat-hub #23).
-# Раз в неделю (вт 04:17 UTC — свободный слот; genome-reconcile занял чт 03:23) геном
+# Раз в неделю (вт 06:12 UTC — свободный слот) геном
 # сверяется с живыми HEAD отслеживаемых ref (поле track_ref клетки: singulyar → ветка
 # rumu — «пин следит за телом», остальные → main). mode=check (по умолчанию) — детектор:
 # дрейф = красный job (exit 2), карта обязана врать не тише территории. mode=fix —
@@ -11,7 +11,7 @@ name: "genome-drift — сверка пинов с живыми HEAD"
 
 on:
   schedule:
-    # вт 04:17 UTC — свободный слот расписания
+    # вт 06:12 UTC — свободный слот расписания
     - cron: "12 6 * * 2"
   workflow_dispatch:
     inputs:
@@ -35,9 +35,12 @@ concurrency:
 
 jobs:
   drift:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
       # python 3.x — предустановленный python3 раннера (стиль репо: без setup-python)
 
       - name: check — детектор дрейфа (красный job = геном отстал от территории)
