@@ -187,6 +187,31 @@ def cmd_check(genome: dict, token: str | None) -> int:
 
 def cmd_fix(genome: dict, token: str | None) -> int:
     rows, errors = _sweep(genome, token)
+
+    # A genome is one snapshot: never publish a partial refresh when even one
+    # cell could not be verified against a live ref. Keep the input object and
+    # on-disk file untouched so a later retry starts from the same baseline.
+    if errors:
+        report = {
+            "tool": "genome_drift",
+            "mode": "fix",
+            "fixed_at": _now_iso(),
+            "genome_version_before": genome.get("genome_version"),
+            "genome_version_after": genome.get("genome_version"),
+            "changed": [],
+            "unchanged": [cell.get("name") for cell in genome.get("cells", [])],
+            "errors": errors,
+            "written": False,
+            "aborted": "incomplete_live_snapshot",
+        }
+        _emit(report)
+        print(
+            "ОТКАЗ: неполный живой снимок — геном не изменён; "
+            "устраните ошибки сверки и повторите --fix",
+            file=sys.stderr,
+        )
+        return EXIT_DRIFT
+
     today = _today()
     changed: list[str] = []
     unchanged: list[str] = []
