@@ -1,0 +1,20 @@
+{
+  "id": "MEM-0005",
+  "statement": "Пин клетки в геноме — живой SHA; геном догоняет пин СОБЫТИЕМ cell-pushed (notify-genome → genome-reconcile), никогда по таймеру.",
+  "tol": {
+    "ttl_days": 30
+  },
+  "acl": {
+    "level": "public",
+    "reason": "канон клетки (гоном догоняется событием) — открыт каждому телу роя и каждому, кто читает репо"
+  },
+  "source": {
+    "repo": "rtynbirf/runtime-protocol",
+    "ref": "2337fc2fa05345f0e488fc0862831bc19b2bea0c",
+    "path": ".github/workflows/ci.yml",
+    "source_sha256": "0309880dfbf48cc2d941957681c74fb0fdb3c5b893501579e0a9988160546f58"
+  },
+  "verified_at": "2026-12-08T00:27:32+00:00",
+  "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash": "028b6c3a737feea1710604f9e61c168d077a730d325361204bd77e15822eabff"
+}
