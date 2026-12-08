@@ -1,0 +1,20 @@
+{
+  "id": "MEM-0007",
+  "statement": "Actions пинуются SHA-каноном; merge dependabot делается осознанно: SHA из диффа сверяется живым ls-remote с каноническим тегом.",
+  "tol": {
+    "ttl_days": 30
+  },
+  "acl": {
+    "level": "public",
+    "reason": "канон безопасности CI — действует на все репо роя открыто, скрывать нечего"
+  },
+  "source": {
+    "repo": "rtynbirf/nous",
+    "ref": "e64519b96f435314885e05f5d9219aff6b0a7bff",
+    "path": "manifests/pins.yaml",
+    "source_sha256": "53d4f879664322138e80c0a4d6ca6e1a5be78c8c8c7e5767b43503cc86944bd8"
+  },
+  "verified_at": "2026-12-08T00:27:32+00:00",
+  "prev": "35e29174bbe056da79867635d8ec4dea75a47445b0a4cba9cea669930845cefa",
+  "hash": "b4891645b05c2f86ec0a6f34c43e68f732f4002bfa8634d2ead1ff0914cf89be"
+}
