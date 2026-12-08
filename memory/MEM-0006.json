@@ -1,0 +1,20 @@
+{
+  "id": "MEM-0006",
+  "statement": "Кровь роя = конверт с допуском (eps/deadband), хеш-цепью prev_hash и ttl; летопись cell-swarm/blood/LEDGER.jsonl tamper-evident (подмена середины ловится сверкой хешей).",
+  "tol": {
+    "ttl_days": 30
+  },
+  "acl": {
+    "level": "public",
+    "reason": "протокол крови открыт по дизайну: конверт читает любая клетка, эхо пишется в общую летопись роя"
+  },
+  "source": {
+    "repo": "rtynbirf/runtime-protocol",
+    "ref": "2337fc2fa05345f0e488fc0862831bc19b2bea0c",
+    "path": "blood.py",
+    "source_sha256": "482db96b2935ac10b2ddfbdc03a56ad9eb662cc8471d6934d7e3035ffb986057"
+  },
+  "verified_at": "2026-12-08T00:27:32+00:00",
+  "prev": "028b6c3a737feea1710604f9e61c168d077a730d325361204bd77e15822eabff",
+  "hash": "35e29174bbe056da79867635d8ec4dea75a47445b0a4cba9cea669930845cefa"
+}
