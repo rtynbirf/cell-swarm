@@ -6,7 +6,7 @@ name: cards-seals
 
 on:
   schedule:
-    - cron: "45 5 * * *" * * 0" # воскресенье 08:00 UTC
+    - cron: "45 5 * * 0"   # воскресенье 08:00 UTC
   workflow_dispatch:
 
 permissions:
