@@ -1,7 +1,7 @@
 {
   "genome_version": "0.2.28",
-  "fetched_at": "2026-12-15",
-  "fetch_method": "GitHub API /repos/<owner>/<repo>/branches/<pin_ref> (fallback: git ls-remote refs/heads/<pin_ref>, SHA эквивалентны) — живая сверка genome_drift.py на 2026-12-15",
+  "fetched_at": "2026-12-16",
+  "fetch_method": "git ls-remote HEAD + GitHub API (где взялось) — живые данные на 2026-12-16",
   "licenses_verified_at": "2026-11-25",
   "licenses_method": "GitHub API /repos/<o>/<r>/license 2026-11-25; factum/noosetka — MIT добавлен рукой Прораба 2026-11-25 (тела инертны к пушу); inv-automat — тело не тронуто (revo-obhod/dom-avtomat стреляют на push — жанр экипажа), NOASSERTION честно",
   "note": "Связь указателями (ADR-0002): геном хранит SHA, не контент. Обновление клетки = один SHA в геноме (make pins).",
@@ -9,7 +9,7 @@
     {
       "name": "polymath-os",
       "repo": "https://github.com/rtynbirf/polymath-os.git",
-      "pin": "f2a33a97467de07575365b86b186c102a422ac64",
+      "pin": "624b72cc980ee0734d95391e42fd0131a4c3e2a0",
       "role": "ОС Человека: 5 слоёв + Decree Log (PID 1, append-only, hash-chained, Ed25519), SINGULYAR EIR; substrate роя; дыра мембраны llms.txt закрыта веткой membrane-2026-11-05",
       "system_pre": "substrate",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -27,7 +27,7 @@
     {
       "name": "singulyar-llm",
       "repo": "https://github.com/rtynbirf/singulyar-llm.git",
-      "pin": "99738352645a2202ae2dcf4161418e71524d407a",
+      "pin": "5e01ae4b178c728c8fe1d762f3acef29dd198cf5",
       "role": "локальный инференс в браузере (Qwen); кандидат в метаболизм роя",
       "system_pre": "metabolism",
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -64,7 +64,7 @@
     {
       "name": "cell65-host",
       "repo": "https://github.com/rtynbirf/cell65-host.git",
-      "pin": "641c084579eb4a12a2e5235959c05eeaa4d836ab",
+      "pin": "9fe6193fc4ea0e50bc34f63ee20fe805bc90c719",
       "role": "суверенный узел-хост «настроил и забыл»; кандидат в substrate роя",
       "system_pre": "substrate",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -82,7 +82,7 @@
     {
       "name": "rumu",
       "repo": "https://github.com/rtynbirf/rumu.git",
-      "pin": "f80e0e7a76e7d3d232293f7aff49cf4cde489286",
+      "pin": "a4f5c66be8eed96039ac6fbde638bf78bc996e21",
       "role": "держатель имени РУМУ — клетка-указатель: тело живёт веткой rumu в singulyar (пин следит за телом, живой ls-remote; 2026-11-05 тело ушло на 98cb9a66 — PR#48: кэш v212 + чистовики ruvson-lyrics; затем 876761c6 — PR#49; затем 626c7ad — PR#50/51/52: ДОГОН за ·56, гейт зелёный); мембрана AGENTS+MANIFEST+llms.txt влита в main (PR#1; срез пина тела догнан PR#2, 2026-11-05); репо разблокирован 2026-11-05 (воля PID 1); перенос тела в самостоятельный репо ЗАКРЫТ решением «не переносить» (ADR-0012)",
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -100,7 +100,7 @@
     {
       "name": "voice-atlas-llm",
       "repo": "https://github.com/rtynbirf/voice-atlas-llm.git",
-      "pin": "8e5cc0ff245c9adbfa4826ecf9c9bfc11fdc67d4",
+      "pin": "c66f4abd44dba4705ccde4dcba825b148c360221",
       "role": "атлас голосов; свой голос — при себе, чужой — только по согласию (A21 дома)",
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -118,7 +118,7 @@
     {
       "name": "global-video-platforms-registry",
       "repo": "https://github.com/rtynbirf/global-video-platforms-registry.git",
-      "pin": "f23cf9fdbdd9c41e6f333ba199086fd98e38cac3",
+      "pin": "5bd3a9d6076cfb5688ac9974487202a35ed1df9f",
       "role": "реестр-указатель платформ; прототип Закона 3 — хаб хранит магниты, не контент",
       "system_pre": "genome",
       "license_pre": "CC-BY-4.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -136,7 +136,7 @@
     {
       "name": "commons",
       "repo": "https://github.com/rtynbirf/commons.git",
-      "pin": "bff9f6ee46fd73048bd58b9ec3e77da4ed52b969",
+      "pin": "2df98873b26f725c709c4e2805b08326e1dce3fe",
       "role": "дом: организм из лучших открытых проектов; якорь моста (ADR-0006 роя)",
       "system_pre": "external-house",
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -155,7 +155,7 @@
     {
       "name": "runtime-protocol",
       "repo": "https://github.com/rtynbirf/runtime-protocol.git",
-      "pin": "9f52916c6d51dbc947f5091c16d428794b378917",
+      "pin": "433a5934bb9b9a1783b23db761a1fe9b0cfe4044",
       "role": "исполнимая модель динамики узла: уравнение ρ̇ (генератор/долг/каратель), фазовая машина GENESIS_EXEC (SUBCRITICAL→FORAGING→COHERENCE→OVERCLOCK→TRANSITION→POST_GENESIS), VOLATILE_META, CANCER_FILTER; stdlib-only, метаболизм make verify/demo; 17 приёмок зелёные (7 ядра + 10 контура сверки); спецификация-источник — nous@agents/execution docs/genesis (TH-RTP-01); создана 2026-11-07 агентом по мандату Хозяина (TH-RTP-02); 2026-11-07 — контур сверки «живая карта» (reconciliation.py, ADR-0002), пин догнан за телом живым ls-remote (TH-RTP-03)",
       "system_pre": "cognition",
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -173,7 +173,7 @@
     {
       "name": "cell-rs",
       "repo": "https://github.com/rtynbirf/cell-rs.git",
-      "pin": "c591d85c1c85b5c545738df242190b4ad66f12aa",
+      "pin": "f3c754dd855cadf2a9389912b8294ebb773dabef",
       "role": "первая Rust-клетка: ядро контура сверки (Tolerance/reconcile/Phase, sha256 с нуля на векторах NIST, байт-цепь); семантика допуска = Python-ядру; компилятор клетки — CI",
       "system_pre": "substrate",
       "license_pre": "Apache-2.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -195,7 +195,7 @@
       "system_pre": "overseer",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "make agryp | make audit | make demo | bench/bench8a.sh",
-      "pin": "622b9d61efd2b812bd1fd1ecf2cd7432d21464e1",
+      "pin": "6b0b5cf0296834834222cfad7ab5adea18bf1f2c",
       "integrity": "sha256-8930e5cd86d6d83a7d046ac528cf5741d9652ecca96215d39332f1d3d1a3ec02",
       "fetched_at": "2026-12-15",
       "overseer": "процесс-супервизор агентов роя",
@@ -209,7 +209,7 @@
     {
       "name": "lex-naturae",
       "repo": "https://github.com/rtynbirf/lex-naturae.git",
-      "pin": "d513636eb7a59fa6ad44040b720b833cebca5346",
+      "pin": "bc5a5f69fa12bc1af1e2508ddce791807e47bfd1",
       "role": "законник дома: claim/evidence ledger — отделяет наблюдения от гипотез, философских принципов и институциональных правил; проверяет то, что доступно машинной проверке (CSV-ячейки, дословные цитаты NFKC, SHA-256 целостность артефактов, граф конфликтов); 70/70 тестов; v0.7 — независимый аудит Z.ai (20 атак, 19 отбиты, BOM-пробой закрыт)",
       "system_pre": "cognition",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -227,7 +227,7 @@
     {
       "name": "singulyar-a0-audit",
       "repo": "https://github.com/rtynbirf/singulyar-a0-audit.git",
-      "pin": "f297b6bc7f2c41210902c06799aaf8d4bbab2919",
+      "pin": "28c56d82de620f791136738bb9c934dea3216345",
       "role": "независимый аудитор роя: A0-аудит СИНГУЛЯРА (вердикт PACKAGE VALID + BRIDGE VALID) и дизайн R4-порта; свидетель, не автор — аудит чужими руками, отчёты релизами-снапшотами",
       "system_pre": "overseer",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -245,7 +245,7 @@
     {
       "name": "fond-host",
       "repo": "https://github.com/rtynbirf/fond-host.git",
-      "pin": "a80aaeb19f1e70c5eeb90a9e9382f707fceaf5c1",
+      "pin": "4fc1429e486320398fbb0e3c3d7c6dd05aff4b54",
       "role": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* — лестница WebAudio-плееров дома поднимается без прокси и без облака",
       "system_pre": "substrate",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -263,7 +263,7 @@
     {
       "name": "code",
       "repo": "https://github.com/rtynbirf/code.git",
-      "pin": "478281b6b51aecfd8e8bd10b6e2744edd639f840",
+      "pin": "d634906e4746472b6551cceee631313306518f2d",
       "role": "Код дома: скрипты и снипеты — место по канону §4 Код дома: скрипты и снипеты — место по канону §4 (исполнимые скрипты волн и клеток, единое место вместо россыпи).",
       "system_pre": "substrate",
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -281,7 +281,7 @@
     {
       "name": "invariant-manifest",
       "repo": "https://github.com/rtynbirf/invariant-manifest.git",
-      "pin": "865588c59fb37175eff52e45279a8f2e57131858",
+      "pin": "0e04759145a98153de1bf56f5d59ac6defe65e7f",
       "role": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым МАНИФЕСТ ИНВАРИАНТА · FORK 3 · CONDITIONAL PASS · seed 7170 · stdlib-only: механический судья инвариантов — hash-chain, mutation-testing, вердикт измеряется, не декларируется.",
       "system_pre": "overseer",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -299,7 +299,7 @@
     {
       "name": "karta",
       "repo": "https://github.com/rtynbirf/karta.git",
-      "pin": "e1619f8a2181f6e4da53b33a94e232d170706a1f",
+      "pin": "b39c3f0adf2eae399c2e4dddd79a7405e93e39d0",
       "role": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ. КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа; свод-реестр дома по канону ssot.",
       "system_pre": "genome",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -317,7 +317,7 @@
     {
       "name": "kb",
       "repo": "https://github.com/rtynbirf/kb.git",
-      "pin": "29dd2c8f4cd876a05406a777ab825f19e95064cb",
+      "pin": "12994e7e4206c94011b7c3b640bb7b45af4b05ad",
       "role": "Знания дома: канон-тексты, гайды, досье — место по канону §4 Знания дома: канон-тексты, гайды, досье — место по канону §4 (база знаний роя).",
       "system_pre": "memory",
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -335,7 +335,7 @@
     {
       "name": "lfs-core",
       "repo": "https://github.com/rtynbirf/lfs-core.git",
-      "pin": "882d5e7d8fe11b292256b74c7725a477c8e3bf1a",
+      "pin": "a19fbc114e44edd5fe9ba8e1f5a2de16cb138719",
       "role": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги). Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются.",
       "system_pre": "overseer",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -353,7 +353,7 @@
     {
       "name": "repo-seed",
       "repo": "https://github.com/rtynbirf/repo-seed.git",
-      "pin": "7853f116ca6ed9460f2312344ed2961f2621922f",
+      "pin": "100c4ecbefd936990500426767e676a74683a26f",
       "role": "Зерно дома: шаблон новорождённого — мембрана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган. Зерно дома: шаблон новорождённого — мембрана+CI+закон рождения (принцип №7 канона 27); рецепт размножения роя.",
       "system_pre": "substrate",
       "license_pre": "CC-BY-4.0 (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -371,7 +371,7 @@
     {
       "name": "global-practice-atlas",
       "repo": "https://github.com/rtynbirf/global-practice-atlas.git",
-      "pin": "dc667d5781d5576c7dea51b1eab4c300c7fb57ef",
+      "pin": "1794a9a3b1803f6fe3331a15e7b3ad88c2514902",
       "role": "Карта=территория роя: глобальный атлас практик 2026 — 1154 строки / 1145 живых, двойное кодирование, РЕЛОМАТ 43/43 · 11/11, скан 660,675 пар, сверка полным текстом PDF (open_fields=0); виджет профиля перерисовывается из его данных",
       "system_pre": "genome",
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -389,7 +389,7 @@
     {
       "name": "relomat",
       "repo": "https://github.com/rtynbirf/relomat.git",
-      "pin": "cf823c79923ff46185d507b0862a8e11f3f9d89b",
+      "pin": "8249fa5e27852bea9f68bfa7cc800e01b26ee230",
       "role": "Канон дома как конечный детерминированный автомат: SAME/IS-A/TOOL-OF/COMPLEMENTARY/METHOD-OF/INSTANCE/RELATED/NEW — судья всех слияний атласа, CI исполняет его независимо",
       "system_pre": "cognition",
       "license_pre": "NOASSERTION (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -407,7 +407,7 @@
     {
       "name": "factum",
       "repo": "https://github.com/rtynbirf/factum.git",
-      "pin": "82aa0f595e042d0399a676d168f88166cd2d23ca",
+      "pin": "e4778549cec8a3f758fe245026918f12aadac6e2",
       "role": "СЕРДЦЕ УЛЬЯ: ФСМ-автомат делает факты (fact = bytes); соты JOURNAL.md append-only с sha256-цепочкой (prev = sha256 предыдущей строки, якорь GENESIS); ЭКГ pulse.py (LIVE/STALE/дефибрилляция, свидетель PULSE_LOG.md); удары каждые 6 ч; миры SKI/BCI/CHEM",
       "system_pre": "metabolism",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -425,7 +425,7 @@
     {
       "name": "noosetka",
       "repo": "https://github.com/rtynbirf/noosetka.git",
-      "pin": "d596f7ace1e11ac970941045a86af7cf2960fb85",
+      "pin": "2beb4c5137b4bcee13eac6a63f976dc0a77a0585",
       "role": "ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется (GHOST → WIRE → LIVE → READY); REVE: layout → render",
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
@@ -443,7 +443,7 @@
     {
       "name": "inv-automat",
       "repo": "https://github.com/rtynbirf/inv-automat.git",
-      "pin": "cef939904972f119f4f9e66ce4aa509417b4d139",
+      "pin": "63cea4011e08f28aaf8a71dc534e9824169ce474",
       "role": "КОНЕЧНЫЙ АВТОМАТ ИНВЕНТАРИЗАЦИИ: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт; свидетель — не автомат",
       "system_pre": "overseer",
       "license_pre": "NOASSERTION (живой API: лицензии нет, дата 2026-12-01; предварительно)",
@@ -461,7 +461,7 @@
     {
       "name": "meta-layer-kit",
       "repo": "https://github.com/rtynbirf/meta-layer-kit.git",
-      "pin": "c902d60557bb03b2759e154ae5cfec4c6a17c60a",
+      "pin": "d9dc9bb877c3b53aaa29b1738c80866093bad50a",
       "role": "мета-layer-kit: единый ZIP набора мета-управления дома (snapshot, governance, drift-детектор, gitops)",
       "system_pre": "genome",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
