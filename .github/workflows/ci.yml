@@ -4,7 +4,7 @@
 # Протокол тишины A-HUSH (волна ×1176, 2026-11-18): step «memory» получает грейс
 # 3×60 с (дрейф такта — память догоняет пуш — не тревога); страж получает
 # «тревогу однажды»: issue alarm:metabolism открывается один раз и разряжается
-# при зелёном такте.
+# при зелёном такте на main.
 name: metabolism
 
 permissions:
@@ -45,25 +45,25 @@ jobs:
             echo "память красная — возможен дрейф такта, перепроверка через 60 с (попытка $i/3)"
             sleep 60
           done
-          echo "память красная надлого — честный красный"
+          echo "память красная надолго — честный красный"
           exit 2
       - name: Разоружение (метаболизм зелёный — страж молчит и снова вооружён)
-        if: success()
+        if: success() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue list -R "$GITHUB_REPOSITORY" --state open --label "alarm:metabolism" --json number -q '.[].number' \
             | while read n; do gh issue close "$n" -R "$GITHUB_REPOSITORY" -c "метаболизм зелёный (run ${{ github.run_id }}) — страж разряжен, тревога снята"; done
       - name: Тревога однажды (circuit breaker)
-        if: failure()
+        if: failure() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh label create "alarm:metabolism" -R "$GITHUB_REPOSITORY" --color b60205 --description "метаболизм: красный надлого" --force 2>/dev/null || true
+          gh label create "alarm:metabolism" -R "$GITHUB_REPOSITORY" --color b60205 --description "метаболизм: красный надолго" --force 2>/dev/null || true
           open=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --label "alarm:metabolism" --json number -q 'length')
           if [ "$open" -eq 0 ]; then
             gh issue create -R "$GITHUB_REPOSITORY" \
-              -t "ALARM: метаболизм красный надлого" \
+              -t "ALARM: метаболизм красный надолго" \
               -b "run ${{ github.run_id }} — verify/test/memory красный после 3 перепроверок. Пока issue открыта — страж молчит (протокол A-HUSH)." \
               -l "alarm:metabolism"
           else
