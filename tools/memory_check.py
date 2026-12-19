@@ -99,7 +99,7 @@ def api_raw(repo, ref, path, token):
         f"{API}/repos/{repo}/contents/{path}?ref={ref}",
         headers={"Authorization": f"Bearer {token}",
                  "Accept": "application/vnd.github+json"})
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=30) as r:
         return base64.b64decode(json.load(r)["content"])
 
 
