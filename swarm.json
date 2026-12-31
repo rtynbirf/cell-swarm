@@ -82,13 +82,13 @@
     {
       "name": "rumu",
       "repo": "https://github.com/rtynbirf/rumu.git",
-      "pin": "046059db5ea165cacf252aff83ffa787e4497f3c",
+      "pin": "0cf31a6245ab7835f1234aaf2cf28caeb2d986d4",
       "role": "держатель имени РУМУ — клетка-указатель: тело живёт веткой rumu в singulyar (пин следит за телом, живой ls-remote; 2026-11-05 тело ушло на 98cb9a66 — PR#48: кэш v212 + чистовики ruvson-lyrics; затем 876761c6 — PR#49; затем 626c7ad — PR#50/51/52: ДОГОН за ·56, гейт зелёный); мембрана AGENTS+MANIFEST+llms.txt влита в main (PR#1; срез пина тела догнан PR#2, 2026-11-05); репо разблокирован 2026-11-05 (воля PID 1); перенос тела в самостоятельный репо ЗАКРЫТ решением «не переносить» (ADR-0012)",
       "system_pre": "senses",
       "license_pre": "MIT (верифицировано живым GitHub API, дата 2026-12-01)",
       "interface": "плеер поверх P2P",
-      "integrity": "sha256-61c3d1ebe6cd4c1c95668319562997bd5155a74684953fa518999b0216f3c937",
-      "fetched_at": "2026-12-30",
+      "integrity": "sha256-b883bb5dd5b6cba6ea476e3c625cd8405f0ef081b9467b6721872f59d1440286",
+      "fetched_at": "2026-12-31",
       "overseer": "держатель имени РУМУ",
       "a2a": {
         "name": "rumu",
