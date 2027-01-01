@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "cell-swarm",
@@ -406,6 +406,12 @@
    "cluster": ""
   },
   {
+   "name": "khozyain",
+   "desc": "ХОЗЯИН ДОМА — аккаунт-уровневый автомат состояния: зелёные main, живые триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
    "name": "noosetka",
    "desc": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
    "lang": "Python",
@@ -420,6 +426,12 @@
   {
    "name": "relomat",
    "desc": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "rent-mechanism-q43",
+   "desc": "Рентный механизм: ядро Q43 v2, шесть законов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч).",
    "lang": "Python",
    "cluster": ""
   },
